@@ -10,3 +10,5 @@
 | 每一次自動考題的結果 | [Actions](https://github.com/swanky/signup-practice/actions)，要登入 GitHub 才看得到印出來的字 |
 
 三個檔各管一件事：`signup.py` 是報名的規則，`test_signup.py` 是考題，`.github/workflows/test.yml` 叫 GitHub 在每次修改之後重考一遍。
+
+紅叉和綠勾的記號，GitHub 只保留 90 天（到 2027 年 3 月底）。過了以後這裡看不到，要看[那一頁](https://swanky.github.io/education/software-engineering/learn/first-pull-request/)的截圖。
